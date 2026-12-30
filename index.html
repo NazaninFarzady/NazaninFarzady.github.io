@@ -1,7 +1,196 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nazanin Farzady's portfolio of machine learning, data analysis and software projects.">
+  <title>Nazanin Farzady | Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f6fa;
+      --surface: #fff;
+      --ink: #17243a;
+      --muted: #47566d;
+      --accent: #2456a6;
+      --line: #dce3ed;
+      --soft: #eaf1ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -5rem;
+      background: var(--surface);
+      padding: .6rem 1rem;
+      z-index: 2;
+    }
+    .skip:focus { top: 1rem; }
+    .wrap { width: min(1080px, calc(100% - 2.5rem)); margin: 0 auto; }
+    header { background: var(--surface); border-bottom: 1px solid var(--line); }
+    nav {
+      min-height: 68px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding: .7rem 0;
+    }
+    .brand { font-weight: 750; color: var(--ink); text-decoration: none; }
+    .nav-links { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { text-decoration: underline; }
+    .hero {
+      padding: clamp(2rem, 6vw, 4.5rem) 0;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: .82rem;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      margin: 0 0 .6rem;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      font-size: clamp(2.3rem, 6vw, 4rem);
+      line-height: 1.12;
+      letter-spacing: -.045em;
+      margin-bottom: 1rem;
+    }
+    .intro { max-width: 710px; font-size: clamp(1rem, 2vw, 1.2rem); color: var(--muted); }
+    .actions { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.5rem; }
+    .button {
+      display: inline-block;
+      border: 1px solid var(--accent);
+      border-radius: 9px;
+      padding: .65rem 1.1rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .primary { background: var(--accent); color: #fff; }
+    .button:hover { text-decoration: underline; }
+    section { scroll-margin-top: 1rem; }
+    h2 { font-size: clamp(1.65rem, 3vw, 2.15rem); letter-spacing: -.03em; margin-bottom: .35rem; }
+    .section-note { color: var(--muted); margin-bottom: 1.5rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+      gap: 1rem;
+    }
+    article {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 1.35rem;
+    }
+    h3 { font-size: 1.22rem; line-height: 1.35; margin-bottom: .55rem; }
+    article p { color: var(--muted); margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.2rem; padding: 0; list-style: none; }
+    .tags li { background: var(--soft); color: #25487e; border-radius: 20px; padding: .2rem .65rem; font-size: .8rem; font-weight: 600; }
+    .project-links { margin-top: auto; display: flex; gap: .9rem; flex-wrap: wrap; font-weight: 650; font-size: .93rem; }
+    #projects { padding-bottom: 3rem; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 1.5rem 0; }
+    footer p { margin: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      article { transition: border-color .15s ease; }
+      article:hover { border-color: #91a8ca; }
+    }
+  </style>
+</head>
 <body>
-<h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="./">Nazanin Farzady</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/NazaninFarzady">GitHub</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section id="about" class="hero" aria-labelledby="name">
+      <p class="eyebrow">Machine learning · Data analysis · Software development</p>
+      <h1 id="name">Hi, I’m Nazanin.</h1>
+      <p class="intro">I’m an Informatics student at the University of Oslo, specializing in Machine Learning and Artificial Intelligence. I enjoy building practical tools, exploring data and creating interactive learning experiences. I’m also interested in helping startups develop useful digital products.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Explore projects</a>
+        <a class="button" href="https://www.linkedin.com/in/nazaninfarzady/">LinkedIn</a>
+      </div>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      <p class="section-note">A selection of my work in software, algorithms and data analysis.</p>
+      <div class="grid">
+        <article>
+          <h3>Graph Algorithms Game</h3>
+          <p>An interactive learning game that visualizes graph algorithms step by step, with a live view of data structures.</p>
+          <ul class="tags"><li>JavaScript</li><li>SVG</li><li>Algorithms</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/NazaninFarzady/graph_algorithms_game">Repository</a>
+            <a href="https://nazaninfarzady.github.io/graph_algorithms_game/">Live demo</a>
+          </div>
+        </article>
+        <article>
+          <h3>Sorting Algorithms Game</h3>
+          <p>A browser game for exploring sorting algorithms through visual, step-by-step interactions.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/NazaninFarzady/sorting-algorithms-game">Repository</a>
+            <a href="https://nazaninfarzady.github.io/sorting-algorithms-game/">Live demo</a>
+          </div>
+        </article>
+        <article>
+          <h3>Settlement Navigator</h3>
+          <p>A multilingual prototype that helps people explore settlement steps and healthcare information in Norway.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/NazaninFarzady/settlement-navigator">Repository</a>
+          </div>
+        </article>
+        <article>
+          <h3>Exploratory vs. Confirmatory Data Analysis</h3>
+          <p>A Python project exploring the differences between exploratory and confirmatory approaches to data analysis.</p>
+          <ul class="tags"><li>Python</li><li>Data analysis</li><li>Jupyter</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/NazaninFarzady/EDA-vs.-CDA">Repository</a>
+          </div>
+        </article>
+        <article>
+          <h3>GAMS to Python Optimization</h3>
+          <p>A conversion of an optimization model from GAMS to Python using Pyomo.</p>
+          <ul class="tags"><li>Python</li><li>Pyomo</li><li>Optimization</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/NazaninFarzady/Convert_GAMS_to_Python_Optimization_Model">Repository</a>
+          </div>
+        </article>
+        <article>
+          <h3>Interactive Visualizations</h3>
+          <p>Examples of interactive and static visualizations for communicating data analysis results.</p>
+          <ul class="tags"><li>Data visualization</li><li>Analytics</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/NazaninFarzady/Interactive-visualizations">Repository</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><p>Nazanin Farzady · <a href="https://github.com/NazaninFarzady">GitHub</a> · <a href="https://www.linkedin.com/in/nazaninfarzady/">LinkedIn</a></p></div>
+  </footer>
 </body>
 </html>
